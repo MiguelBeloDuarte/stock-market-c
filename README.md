@@ -57,9 +57,8 @@ See the project specification for the full command list.
 
 ## Project Context
 
-Built collaboratively in a 2-person team. Evaluated through automated testing (Pandora platform) and individual defense with on-the-spot code modifications.
+Built By me. Evaluated through automated testing (Pandora platform) and individual defense with on-the-spot code modifications.
 
-## Authors
+## Author
 
-- Miguel Belo Duarte
-- [Nome do colega de grupo]
+- Miguel Duarte
